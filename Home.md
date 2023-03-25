@@ -1,0 +1,6 @@
+Welcome to the Ivanov wiki!
+Senks jdncijsncijedncdscdlkendkcjnej c
+wdkjcnweijdcnwjhnciewjndceijwncojiencow
+dkjchbuwehdbciwjnecijwnidcjnwijnciw
+woidujnciwjbencijwnecijnweoijcdnwoienciowecw
+kwjecbniuwehbcuwihbecu
